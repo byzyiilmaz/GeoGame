@@ -1,6 +1,6 @@
 
 <p>
-  <img align="left" src="logo.png" alt="Race Against the Flames Logo" width="80">
+  <img align="left" src="logo.png" alt="Race Against the Flames Logo" width="70">
 </p>
 
 # Race Against the Flames
