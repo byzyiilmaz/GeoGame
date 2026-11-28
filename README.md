@@ -1,16 +1,10 @@
 
-<p>
-  <img align="left" src="logo.png" alt="Race Against the Flames Logo" width="70">
-</p>
-
-# Race Against the Flames
+<h1>Race Against the Flames</h1>
 
 ### Wildfire Response in Türkiye
 
-<br clear="left">
-
 <p>
-  <a href="https://byzyiilmaz.github.io/GeoGame/"><strong>🔥 PLAY THE GAME – Race Against the Flames</strong></a>
+  <a href="https://byzyiilmaz.github.io/GeoGame/" style="text-decoration: none;"><strong>🔥 PLAY THE GAME – Race Against the Flames</strong></a>
 </p>
 
 ## 1. Project Description
