@@ -1,10 +1,9 @@
+
 # Race Against the Flames
 
 ### Wildfire Response in Türkiye
 
-<p>
-  <a href="https://byzyiilmaz.github.io/GeoGame/" style="text-decoration: none;"><strong>🔥 PLAY THE GAME – Race Against the Flames</strong></a>
-</p>
+[**🔥 PLAY THE GAME – Race Against the Flames**](https://byzyiilmaz.github.io/GeoGame/)
 
 ## 1. Project Description
 
@@ -27,7 +26,7 @@ The project uses Leaflet for the mission and gameplay maps and OpenLayers for po
 
 The game consists of six missions located in different parts of Türkiye. Each mission has its own geographic setting, difficulty level, and time limit.
 
-| Mission | Location | Protected Area | Difficulty | Duration |
+| **Mission** | **Location** | **Protected Area** | **Difficulty** | **Duration** |
 |---|---|---|---|---|
 | 1 | Antalya | Güllük Dağı (Termessos) National Park | Easy | 125 seconds |
 | 2 | Muğla | Marmaris National Park | Medium | 125 seconds |
@@ -118,7 +117,7 @@ Players must monitor the fire continuously and use their resources before the fi
 
 The project was developed using the following technologies:
 
-| Technology | Purpose |
+| **Technology** | **Purpose** |
 |---|---|
 | HTML5 | Page structure |
 | CSS3 | Styling and visual design |
@@ -254,6 +253,10 @@ The published version is available through the **PLAY THE GAME** link at the top
 - Assistance with coding map interactions and the fire spread simulation.
 - Identifying coding errors and evaluating possible solutions.
 - Learning JavaScript concepts such as event handlers, closures, lexical scope, and DOM manipulation through examples.
+
+### What I Learned
+
+During this project, I learned how JavaScript event handlers connect user actions to game functions. I understood how Leaflet events, such as `click` and `mousemove`, allow users to interact with map elements. I also learned how closures work by accessing variables from their surrounding scope, and how DOM manipulation allows the game interface to be updated dynamically. These concepts helped me understand how interactive web applications work.
 
 ### My Contributions
 
