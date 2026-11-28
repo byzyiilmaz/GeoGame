@@ -1,11 +1,8 @@
-
-<h1>Race Against the Flames</h1>
 # Race Against the Flames
 
 ### Wildfire Response in Türkiye
 
 <p>
-  <a href="https://byzyiilmaz.github.io/GeoGame/" style="text-decoration: none;"><strong>🔥 PLAY THE GAME – Race Against the Flames</strong></a>
   <a href="https://byzyiilmaz.github.io/GeoGame/" style="text-decoration: none;"><strong>🔥 PLAY THE GAME – Race Against the Flames</strong></a>
 </p>
 
