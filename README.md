@@ -1,9 +1,11 @@
 
 <h1>Race Against the Flames</h1>
+# Race Against the Flames
 
 ### Wildfire Response in Türkiye
 
 <p>
+  <a href="https://byzyiilmaz.github.io/GeoGame/" style="text-decoration: none;"><strong>🔥 PLAY THE GAME – Race Against the Flames</strong></a>
   <a href="https://byzyiilmaz.github.io/GeoGame/" style="text-decoration: none;"><strong>🔥 PLAY THE GAME – Race Against the Flames</strong></a>
 </p>
 
@@ -137,37 +139,37 @@ The project uses interactive maps to represent mission locations, wildfire areas
 
 The maps provide the geographic context needed to understand the mission areas and observe the effects of wildfire spread.
 
+The wildfire spread and forest grid are generated procedurally using JavaScript for gameplay purposes. They do not represent real-time wildfire observations or an official forest inventory dataset.
+
 ## 11. Event Handlers
 
-JavaScript event handlers are used to make the game interactive.
+JavaScript event handlers are used to make the game interactive by responding to player actions on the maps.
 
-Some examples used in the project include:
-
-**Click Event**
+### 1. Mission Marker Click Event
 
 ```javascript
-element.addEventListener("click", function() {
-    // Performs an action when the element is clicked.
-});
+m.marker.on("click", () => selectMission(m.id));
 ```
 
-**Mousemove Event**
+This event handler is attached to each mission marker on the Leaflet map. When the player clicks a marker, the `selectMission()` function is called with the corresponding mission ID. This allows the player to select a mission directly from the map.
+
+### 2. Map Click Event
 
 ```javascript
-map.on("mousemove", function(e) {
-    // Responds to mouse movement on the map.
-});
+gameMap.on("click", onMapClick);
 ```
 
-**Keyboard Event**
+This event handler listens for clicks on the game map and calls the `onMapClick()` function. Depending on the selected response tool, the player can use water to extinguish active fire cells or select two points to create a firebreak.
+
+### 3. Map Mouse Movement Event
 
 ```javascript
-document.addEventListener("keydown", function(e) {
-    // Responds to keyboard input.
-});
+gameMap.on("mousemove", onMapMove);
 ```
 
-These events allow players to interact with the map, select tools, and control gameplay.
+This event handler detects mouse movement over the game map and calls the `onMapMove()` function. When the water tool is selected, a circular preview follows the cursor to show the approximate intervention area before the player clicks the map.
+
+These event handlers connect player actions to mission selection, firefighting operations, and visual feedback on the interactive map.
 
 ## 12. Closures
 
@@ -269,6 +271,6 @@ The published version is available through the **PLAY THE GAME** link at the top
 
 Race Against the Flames combines Web GIS technologies with an interactive wildfire response game.
 
-By using geographic information, real-time fire spread simulation, and resource management mechanics, the project aims to raise awareness about the risks of forest fires and the importance of protecting natural areas.
+By using geographic information, fire spread simulation, and resource management mechanics, the project aims to raise awareness about the risks of forest fires and the importance of protecting natural areas.
 
 The project demonstrates how web mapping technologies and JavaScript can be used to create an interactive and educational GIS application.
