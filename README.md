@@ -1,203 +1,216 @@
 
 <p align="center">
-  <img src="logo.png" alt="Alevle Yarış Logo" width="180">
+  <img src="logo.png" alt="Race Against the Flames Logo" width="220">
 </p>
+
+# Race Against the Flames
+### Wildfire Response in Türkiye
 
 <p align="center">
-  <a href="https://byzyiilmaz.github.io/GeoGame/">
-    🔥 <strong>PLAY THE GAME – Race Against the Flames</strong>
-  </a>
+  <a href="https://byzyiilmaz.github.io/GeoGame/"><strong>🔥 PLAY THE GAME</strong></a>
 </p>
-
-# 🔥 Race Against the Flames | Wildfire Response in Türkiye
 
 ## 1. Project Description
 
-**Race Against the Flames** is an interactive web-based GeoGame that focuses on forest fires and wildfire response in Türkiye. The game aims to raise awareness about forest fires by allowing players to experience the challenges of controlling fire spread in different geographical locations.
+Race Against the Flames is an interactive Web GIS game developed to raise awareness about forest fires and the importance of protecting natural areas in Türkiye.
 
-Players take on the role of a wildfire response team and try to extinguish fires before they spread across protected natural areas. They must manage limited resources, consider wind conditions, and complete missions within a given time.
+Players take on the role of a wildfire response coordinator and try to protect forests and national parks from spreading wildfires. The game combines geographic information systems, interactive maps, and JavaScript-based gameplay mechanics.
 
-The game combines web mapping technologies with a grid-based fire simulation to create an educational and interactive experience.
+The project uses Leaflet for the mission and gameplay maps and OpenLayers for post-game spatial analysis. Players must use their limited resources effectively, manage time, and prevent the fire from reaching protected areas.
 
 ## 2. Game Requirements
 
-The main objective is to extinguish all active fires in each mission before the time runs out.
+- A total of six missions with different locations and difficulty levels.
+- Each mission has a specific time limit and limited resources.
+- Players must protect forests and national parks by controlling the spread of wildfires.
+- Water intervention and firebreak tools are available to fight the fire.
+- Players have three lives throughout the game.
+- The interface supports both Turkish and English.
 
-Players must:
+## 3. Game Progression and Missions
 
-- Monitor the fire spread on the map.
-- Use limited water resources effectively.
-- Create firebreaks to prevent the fire from spreading.
-- Consider wind direction and speed.
-- Complete missions within the given time.
-- Achieve the highest possible score while preserving lives.
+The game consists of six missions located in different parts of Türkiye. Each mission has its own geographic setting, difficulty level, and time limit.
 
-The game becomes more challenging as players progress through the missions.
+| Mission | Location | Protected Area | Difficulty | Duration |
+|---|---|---|---|---|
+| 1 | Antalya | Güllük Dağı (Termessos) National Park | Easy | 125 seconds |
+| 2 | Muğla | Marmaris National Park | Medium | 125 seconds |
+| 3 | İzmir | Dilek Peninsula–Büyük Menderes Delta National Park | Medium | 125 seconds |
+| 4 | Çanakkale | Kazdağı National Park | Hard | 120 seconds |
+| 5 | Adana | Karatepe-Aslantaş National Park | Expert | 115 seconds |
+| 6 | Ankara | Hacettepe Beytepe Campus | Bonus / Special Mission | 125 seconds |
 
-## 3. Game Progression
+Missions are unlocked progressively. Players must complete the previous mission to access the next one.
 
-The game consists of six missions located in different parts of Türkiye. Each mission has its own difficulty level, geographical setting, wind conditions, and fire spread parameters.
+## 4. Tasks and Lives
 
-| Mission | Location | Difficulty |
-|---|---|---|
-| 1 | Antalya – Güllük Dağı (Termessos) National Park | Easy |
-| 2 | Muğla – Marmaris National Park | Medium |
-| 3 | İzmir – Dilek Peninsula–Büyük Menderes Delta National Park | Medium |
-| 4 | Çanakkale – Kazdağı National Park | Hard |
-| 5 | Adana – Karatepe-Aslantaş National Park | Expert |
-| 6 | Ankara – Hacettepe Beytepe Campus | Bonus |
+The main objective is to prevent the wildfire from reaching the protected area.
 
-The missions are unlocked progressively. Completing a mission allows the player to advance to the next one.
+Players have two main intervention tools:
 
-## 4. Number of Tasks and Lives
+- **Water Intervention:** Used to extinguish active fire cells.
+- **Firebreak:** A line created by selecting two points on the map. It helps prevent the fire from spreading across the line.
 
-The game contains **six missions** in total.
+Each mission provides a limited amount of water and two firebreaks. Players must decide when and where to use these resources.
 
-Players start with **three lives**. A life is lost when a mission fails or when the player leaves an active mission before completing it.
-
-When all lives are lost, the player cannot continue playing with the same remaining lives.
+Players start the game with three lives. Losing a mission or leaving an active mission results in losing one life.
 
 ## 5. How to Play
 
-Players can use two main tools to control the fire:
+1. Open the game using the **PLAY THE GAME** link.
+2. Enter the game and select an available mission from the Türkiye mission map.
+3. Review the mission information, including the time limit, weather conditions, and available resources.
+4. Start the mission and monitor the fire on the interactive map.
+5. Select the water intervention tool to extinguish active fire cells.
+6. Use the firebreak tool by selecting two points on the map to create a protective line.
+7. Try to prevent the fire from reaching the protected area before time runs out.
+8. Complete missions to unlock the next ones and improve your score.
 
-- **Water:** Used to extinguish active fire areas. Water resources are limited in each mission.
-- **Firebreak:** Creates a barrier on the map to prevent or reduce the spread of fire. Players can use a limited number of firebreaks.
+The game also includes pause and resume controls.
 
-Players must choose the right time and location to use these tools. Effective resource management is essential for completing missions successfully.
+## 6. Scoring and High Scores
 
-## 6. Scoring System
+The final score is calculated based on the player's performance during each mission.
 
-The score is calculated according to the player's performance during each mission.
+The scoring system includes:
 
-The scoring system considers:
+- **Game Score:** Points earned through in-game actions.
+- **Remaining Time:** 12 points for each second remaining when the mission ends.
+- **Mission Completion Bonus:** 500 points for successfully completing the mission.
+- **Star Bonus:** 100 additional points for each star earned.
 
-- Points earned during firefighting activities.
-- Remaining time.
-- Successful completion of the mission.
-- Mission performance and efficiency.
+The star rating is determined by the remaining time and resource efficiency:
 
-A successful mission provides an additional **500-point bonus**. Remaining time also contributes to the final score.
-
-The game rewards players who extinguish fires efficiently and complete missions quickly.
-
-## 7. High-Score Mechanism
-
-The game keeps track of the player's best score for each mission and the total accumulated score.
-
-Player information and progress are stored using the browser's `localStorage`. This allows the game to remember the player's name, unlocked missions, completed missions, best scores, and total score between visits.
-
-## 8. Star Rating System
-
-At the end of a successful mission, players receive between one and three stars depending on their performance.
-
-The star criteria are:
-
-- **3 stars:** More than 45 seconds remaining and an efficiency rate above 70%.
+- **3 stars:** More than 45 seconds remaining and an efficiency value of at least 0.7.
 - **2 stars:** More than 15 seconds remaining.
-- **1 star:** Successful completion without meeting the higher star criteria.
+- **1 star:** Successful mission completion without meeting the higher star criteria.
 
-Failed missions receive no stars.
+The total mission score is calculated using the following formula:
 
-## 9. Temporal Component
+`Total Score = Game Score + (Remaining Time × 12) + Completion Bonus + (Stars × 100)`
 
-Time is an important part of the gameplay. Each mission has a countdown timer, and players must extinguish the fire before the time runs out.
+The completion bonus is 500 points for a successful mission and 0 otherwise.
 
-Mission durations range from **115 to 125 seconds**, depending on the difficulty level.
+## 7. High Score Mechanism
 
-Fire spread is updated periodically during the game. Wind speed, wind direction, and mission-specific spread parameters affect how quickly the fire expands.
+The game saves player progress using the browser's Local Storage.
 
-These time-based and environmental conditions require players to make decisions quickly and manage their resources carefully.
+The saved information includes:
 
-## 10. JavaScript Libraries and Technologies
+- Player name
+- Completed missions
+- Unlocked missions
+- Best score for each mission
+- Remaining lives
+- Total score information
 
-The project uses the following technologies:
+The combined high score is calculated by adding the best scores achieved in each mission.
 
-- **HTML5:** Provides the structure of the game interface.
-- **CSS3:** Handles the visual design, layout, and responsive styling.
-- **JavaScript:** Controls the game logic, fire simulation, interactions, and scoring system.
-- **Leaflet 1.9.4:** Used for interactive maps and gameplay map interactions.
-- **OpenLayers 10.6.1:** Used for the analysis map displayed at the end of a mission.
-- **localStorage:** Stores player information and game progress in the browser.
+This allows players to return to the game without losing their saved progress.
+
+## 8. Temporal Component and Fire Simulation
+
+Time is an important part of the gameplay. Each mission has a specific time limit, ranging from 115 to 125 seconds.
+
+The wildfire simulation updates every 1000 milliseconds (1 second). During the simulation, fire can spread from burning cells to neighboring forest cells.
+
+Each mission defines a wind direction and speed. Wind direction is incorporated into the spread simulation, affecting the direction and probability of fire spreading to neighboring forest cells. Wind speed is displayed as an environmental indicator and used to classify the spread level in the HUD.
+
+Players must monitor the fire continuously and use their resources before the fire reaches the protected area.
+
+## 9. JavaScript Libraries and Technologies
+
+The project was developed using the following technologies:
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Page structure |
+| CSS3 | Styling and visual design |
+| JavaScript | Game logic and interactions |
+| Leaflet 1.9.4 | Mission and gameplay maps |
+| OpenLayers 10.6.1 | Post-game analysis map |
+| Browser Local Storage | Saving player progress |
+
+## 10. Geographic Data and Map Sources
+
+The project uses interactive maps to represent mission locations, wildfire areas, and protected regions.
+
+- **Esri Basemaps:** Used as the basemap source for the Leaflet mission and gameplay maps.
+- **OpenStreetMap:** Used as the basemap source for the OpenLayers post-game analysis map.
+
+The maps provide the geographic context needed to understand the mission areas and observe the effects of wildfire spread.
 
 ## 11. Event Handlers
 
-Three different JavaScript event handlers are implemented in the project:
+JavaScript event handlers are used to make the game interactive.
 
-**1. Click Event**
+Some examples used in the project include:
 
-```javascript
-m.marker.on("click", () => selectMission(m.id));
-```
-
-This event allows the player to select a mission by clicking on its map marker.
-
-**2. Mousemove Event**
+**Click Event**
 
 ```javascript
-gameMap.on("mousemove", onMapMove);
-```
-
-This event detects mouse movement over the game map. It is used to update the water tool preview according to the cursor position.
-
-**3. Keydown Event**
-
-```javascript
-$("playerNameInput").addEventListener("keydown", e => {
-    if (e.key === "Enter") savePlayerName();
-    if (e.key === "Escape") {
-        // Close the name dialog
-    }
+element.addEventListener("click", function() {
+    // Performs an action when the element is clicked.
 });
 ```
 
-This event allows the player to use the Enter and Escape keys while interacting with the player name dialog.
+**Mousemove Event**
 
-## 12. Use of Closures
+```javascript
+map.on("mousemove", function(e) {
+    // Responds to mouse movement on the map.
+});
+```
 
-Closures are used in the project through JavaScript's lexical scope mechanism.
+**Keyboard Event**
 
-For example, inside the `startMission()` function, the grid size is defined as:
+```javascript
+document.addEventListener("keydown", function(e) {
+    // Responds to keyboard input.
+});
+```
+
+These events allow players to interact with the map, select tools, and control gameplay.
+
+## 12. Closures
+
+A closure occurs when an inner function remembers and accesses variables from its outer function's scope, even after the outer function has finished executing.
+
+In this project, the `idx` function inside `startMission()` is an example of a closure:
 
 ```javascript
 const N = 64;
 const idx = (x, y) => y * N + x;
 ```
 
-The `idx` function accesses the variable `N` from its outer lexical scope. This is an example of a closure because the inner function retains access to variables defined in its surrounding scope.
+The `idx` function uses the variable `N`, which is declared in the surrounding `startMission()` function. Since the inner function retains access to this variable through its lexical scope, it demonstrates the closure concept.
 
-This approach is used to convert two-dimensional grid coordinates into a one-dimensional array index.
+The function converts two-dimensional grid coordinates `(x, y)` into a one-dimensional array index.
 
 ## 13. DOM Interaction
 
-The Document Object Model (DOM) is used to update the game interface dynamically.
+The Document Object Model (DOM) is used to dynamically update the game's interface.
 
-A helper function is defined to access HTML elements:
+JavaScript accesses and modifies HTML elements to display information such as:
+
+- Remaining time
+- Player score
+- Available water resources
+- Remaining firebreaks
+- Number of lives
+- Mission results and notifications
+
+For example, the following function is used to access an HTML element by its ID:
 
 ```javascript
 const $ = id => document.getElementById(id);
 ```
 
-For example, the score display can be updated with:
+This makes it easier to update the interface during gameplay.
 
-```javascript
-$("score").textContent = game.score;
-```
+## 14. Project Structure
 
-The project also uses DOM methods such as `classList`, `innerHTML`, and `addEventListener` to update interface elements, display notifications, manage overlays, and respond to player actions.
-
-## 14. Open Data and Geographic Sources
-
-The project uses publicly available map services to provide geographical context.
-
-- **Esri World Imagery:** Used as the satellite imagery basemap in the Leaflet maps.
-- **OpenStreetMap (OSM):** Used as the basemap for the OpenLayers analysis map.
-
-The geographical locations and mission parameters are defined within the project code. The fire spread itself is simulated for gameplay purposes and does not represent real-time wildfire monitoring.
-
-## 15. Project File Structure
-
-The project consists of the following files:
+The project files are organized as follows:
 
 ```text
 GeoGame/
@@ -209,34 +222,32 @@ GeoGame/
 └── README.md
 ```
 
-- **index.html:** Contains the HTML structure of the game interface.
-- **style.css:** Contains the visual design and responsive page layout.
-- **script.js:** Contains the game logic, map interactions, fire simulation, and scoring system.
-- **logo.png:** Contains the project logo.
-- **README.md:** Provides information and documentation about the project.
+- `index.html`: Main structure of the game.
+- `style.css`: Visual design and layout.
+- `script.js`: Game mechanics, map interactions, and fire simulation.
+- `logo.png`: Project logo.
+- `README.md`: Project documentation.
 
-## 16. How to Run the Project Locally
+## 15. Running Locally
 
-To run the project on your computer:
+To run the project locally:
 
-1. Clone or download the GitHub repository.
-2. Open the project folder.
-3. Open the `index.html` file in a web browser.
-4. Make sure you have an internet connection because map libraries and map tiles are loaded from external sources.
+1. Download or clone the project repository.
+2. Open the project folder in Visual Studio Code.
+3. Open `index.html` using a local development server, such as the Live Server extension.
+4. The game will open in your web browser.
 
-The project does not require a separate backend server.
+An active internet connection is required to load the external map tiles and libraries.
 
-## 17. Deployment
+## 16. Deployment
 
-The project is published as a web application using **GitHub Pages**.
+The project is hosted using GitHub Pages.
 
-GitHub Pages hosts the project directly from the repository, allowing users to access and play the game through a web browser without installing additional software.
+The repository is connected to GitHub Pages, allowing the game to be accessed directly through a web browser without requiring a local installation.
 
-**Live Game:**
+The published version is available through the **PLAY THE GAME** link at the top of this README.
 
-https://byzyiilmaz.github.io/GeoGame/
-
-## 18. Use of Artificial Intelligence
+## 17. Use of Artificial Intelligence
 
 **ChatGPT** was used as an artificial intelligence tool during the development of this project. The idea, purpose, and game concept were determined by me, while AI was used as an assistant during coding, debugging, and learning JavaScript concepts.
 
@@ -257,10 +268,10 @@ https://byzyiilmaz.github.io/GeoGame/
 - The game was tested, encountered errors were fixed, and the project was published on GitHub Pages.
 - Code and suggestions provided by AI were evaluated and adapted according to the needs of the project.
 
-## 19. Conclusion
+## 18. Conclusion
 
-Race Against the Flames combines web mapping technologies and game mechanics to create an interactive experience about wildfire response.
+Race Against the Flames combines Web GIS technologies with an interactive wildfire response game.
 
-The project provides an opportunity to explore how geographical information, environmental conditions, and limited resources can influence wildfire management decisions.
+By using geographic information, real-time fire spread simulation, and resource management mechanics, the project aims to raise awareness about the risks of forest fires and the importance of protecting natural areas.
 
-Through this project, practical experience was gained in web development, JavaScript programming, interactive mapping, and the use of Leaflet and OpenLayers.
+The project demonstrates how web mapping technologies and JavaScript can be used to create an interactive and educational GIS application.
