@@ -1,15 +1,13 @@
 
-<table>
-  <tr>
-    <td width="75" align="center" valign="middle">
-      <img src="logo.png" alt="Race Against the Flames Logo" width="65">
-    </td>
-    <td valign="middle">
-      <h1>Race Against the Flames</h1>
-      <h3>Wildfire Response in Türkiye</h3>
-    </td>
-  </tr>
-</table>
+<p>
+  <img align="left" src="logo.png" alt="Race Against the Flames Logo" width="80">
+</p>
+
+# Race Against the Flames
+
+### Wildfire Response in Türkiye
+
+<br clear="left">
 
 <p>
   <a href="https://byzyiilmaz.github.io/GeoGame/"><strong>🔥 PLAY THE GAME – Race Against the Flames</strong></a>
